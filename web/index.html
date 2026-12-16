@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Self-Service Car Wash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Terminál myčky -->
+    <div id="app" class="overlay hidden">
+        <div class="modal">
+            <div class="header">
+                <div>
+                    <h1 id="uiTitle">Self-Service Car Wash</h1>
+                    <p id="uiSubtitle">Select a wash program and payment method</p>
+                </div>
+                <button id="closeBtn" class="close-btn">✕</button>
+            </div>
+
+            <!-- Stav znečištění auta + přepínač platby -->
+            <div class="status-bar">
+                <div class="dirt-box">
+                    <span id="uiDirtLabel" class="dirt-label">Vehicle Dirt</span>
+                    <div class="dirt-value-row">
+                        <span id="dirtPercent" class="dirt-percent">65%</span>
+                        <span id="dirtBadge" class="dirt-badge">Dirty</span>
+                    </div>
+                </div>
+
+                <div id="accountSwitch" class="account-switch">
+                    <button id="btnCash" class="acc-btn active" data-account="cash">Cash</button>
+                    <button id="btnBank" class="acc-btn" data-account="bank">Bank</button>
+                </div>
+            </div>
+
+            <div id="programsList" class="programs"></div>
+
+            <div class="footer">
+                <span id="uiCloseHint">Press ESC to close</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mířící tečka a vícefázový HUD -->
+    <div id="washHud" class="hidden">
+        <div id="crosshair" class="crosshair"></div>
+
+        <div class="hud-panel">
+            <div class="stage-pill" id="hudStage">STAGE 1/2 • ACTIVE SNOW FOAM</div>
+            <div class="hud-top">
+                <span id="hudStatus" class="hud-status">Aim at the vehicle</span>
+                <span id="hudPercent" class="hud-percent">0%</span>
+            </div>
+            <div class="progress-track">
+                <div id="progressBar" class="progress-fill"></div>
+            </div>
+            <div id="hudControls" class="hud-controls">[LMB] Spray  •  [X] Finish</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
