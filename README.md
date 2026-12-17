@@ -27,11 +27,11 @@ All car wash locations are defined inside the `Config.Stations` table in **`conf
 
 ### Step 1: Get Coordinates (`vec4`)
 
-1. Go in-game to the spot where you want the car wash unit to stand.
-2. Stand with your **back against the wall or pillar**, facing **out toward the parking bay** (the prop spawns facing the same direction as your character).
-3. Run the `ox_lib` command `/coords` and copy the **`vec4(x, y, z, heading)`** value.
+1. Stand in-game at the spot where you want the car wash unit to be placed.
+2. Position your character with their **back against the wall or pillar**, facing **out toward the parking bay** — the prop will spawn facing the same direction as your character.
+3. Grab your current coordinates (`x, y, z`) and heading (`w`) using your server's position tool or debug menu and format them as **`vec4(x, y, z, heading)`**.
 
-> **Tip:** Keep the terminal within **8 meters** (`Config.MaxVehicleDistance`) of where players park their vehicle, otherwise the terminal will not detect the car.
+> **Tip:** Keep the terminal within **8 meters** (`Config.MaxVehicleDistance`) of the wash bay so it reliably detects vehicles parked there.
 
 ### Step 2: Add the Entry to `config.lua`
 
