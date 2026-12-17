@@ -72,3 +72,10 @@ restart sc_carwash
 - **Hold Left Click (`LMB`)** – Spray foam / water / wax
 - **Move around the vehicle** – `+35%` cleaning speed bonus
 - **Press `X`** – Cancel and finish the wash session early
+
+
+---
+
+## License
+
+This resource is released under the **Free Community License** (see [LICENSE](LICENSE)). Free to use and modify on your own FiveM server(s); resale, monetization, or unauthorized redistribution is not permitted.
